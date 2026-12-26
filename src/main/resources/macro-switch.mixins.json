@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.macroswitch.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MacroMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
