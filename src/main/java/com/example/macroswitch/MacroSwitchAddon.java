@@ -10,6 +10,7 @@ public class MacroSwitchAddon extends MeteorAddon {
     @Override
     public void onInitialize() {
         for (int i = 1; i <= 5; i++) Modules.get().add(new MacroBlocker(i));
+                Modules.get().add(new XbowCart());
     }
 
     @Override
